@@ -236,6 +236,38 @@ header,.footer{flex-shrink:0}
   text-underline-offset: 4px;
 }
 
+.totalmeter-intro {
+  max-width: 68ch;
+}
+.totalmeter-gallery {
+  max-width: 840px;
+  margin: 30px 0;
+}
+.totalmeter-gallery.is-enhanced .app-screens-frame {
+  aspect-ratio: auto;
+  background: #181d21;
+}
+.totalmeter-gallery.is-enhanced .app-screenshot:not([hidden]) {
+  height: clamp(170px, 55vw, 510px);
+}
+.totalmeter-gallery.is-enhanced #tm-portrait:not([hidden]) {
+  height: clamp(420px, 110vw, 585px);
+}
+.totalmeter-gallery .app-screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 510px;
+  object-fit: contain;
+}
+.totalmeter-gallery.is-enhanced .app-screenshot img {
+  height: 100%;
+  max-height: none;
+}
+.totalmeter-gallery.is-enhanced .app-screenshot:focus-visible {
+  outline-offset: 2px;
+}
+
 .page-index {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
